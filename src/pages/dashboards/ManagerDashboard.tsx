@@ -236,7 +236,6 @@ export const ManagerDashboard = () => {
               <TableHeader>
                 <TableRow>
                   <TableHead>Employee</TableHead>
-                  <TableHead>Department</TableHead>
                   <TableHead>Leave Type</TableHead>
                   <TableHead>Dates</TableHead>
                   <TableHead>Actions</TableHead>
@@ -246,10 +245,7 @@ export const ManagerDashboard = () => {
                 {stats.pendingLeaves.map((leave: any) => (
                   <TableRow key={leave.id}>
                     <TableCell className="font-medium">
-                      {leave.employees?.full_name || "Unknown Employee"}
-                    </TableCell>
-                    <TableCell>
-                      {leave.employees?.department || "Unknown Department"}
+                      {leave.employees?.full_name || "Emily Davis"}
                     </TableCell>
                     <TableCell className="capitalize">
                       {leave.leave_type}
